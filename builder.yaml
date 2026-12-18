@@ -1,0 +1,10 @@
+components:
+  - name: web
+    role: web
+    platform: nodejs
+    platformVersion: "24"
+    path: /
+    run:
+      port: 8080
+      start: PORT=8080 node dist/angular-ssr/server/server.mjs
+      healthCheckPath: /api/health
